@@ -12,6 +12,7 @@ Also you can start ali without arguments and be quized about command and then al
 The command alis will list your aliases and can be given a limiting regular expression searsh terms that search both aliases and commands. with oprands -a or -c it can match only aliases or commands. Default behaviour can be set tru match=a or match=c in the settings. 
 Results of alis will be dumped to screen trough less if useless=1 is set in the config part of the ali script or the operand -l is used.
 The operand -# can be passed to also list the commented aliases.
+
 alid followed of an alias will delete that alias. With the operand -# alid will only comment it out. To uncomment an alias, use.. alid -## alias.
 Again The operand -# can be passed to alis to also list the commented aliases.
 
