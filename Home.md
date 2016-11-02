@@ -18,13 +18,17 @@ Again The operand -# can be passed to alis to also list the commented aliases.
 
 The text strings used for the Quis and comfirmations can easyli be translated and are located in the beginning of the ali script close to the settings.
 
-ali can also set the use of aliases to paste the actuall command to the comandline before execution if the showcommand=1 is set in the settings. 
-This can be good for the posibility to change the commands string or for educational purposes.
+ali can also set bash to paste the actuall command to the comandline before execution if the showcommand=1 is set in the settings. 
+This can be good for the posibility to change the commands string or for educational purposes. Dont forget if you are a newbee that you might end up on a foreign mashine and not have access to your aliases. Its good to know linux and when you feel you know that command you can always send it to no show with a alish -sh as you just will see.
 
-There is also possible to make a list of aliases to be shown like this by adding the operand -sh when adding the alias with ali. This behaviour will be reversed if showcommand=1 is set.
-The status of an alias in regard to this list can be changed by passing the operands -sh and -shx to alid together with the alias or a matching regular expression with the operand -r. Like this.. alid -sh myalias or alid -shx myalias or alid -sh -r regexp or with a regexpression for the commands with the operand -rc.
-So.. alid -shx -rc -r myregxpress
-All operands are easy to change in the source.
+It is possible to make a list of aliases to be shown like this by adding the operand -sh when adding the alias with ali. This behaviour will be reversed if show command is set to default with showcommand=1 set.
+The status of an alias in regard to this list can be changed by passing the operands -sh and -shx to alid together with the alias or a matching regular expression with the operands -r and/or -rc. 
+Like this.. alid -sh myalias or alid -shx myalias or alid -sh -r regexp or with a regexpression for the commands with the operand -rc.
+So.. alid -shx -rc -r myregxpress takes away the show status of all entrys that have myregexpress in either alias or command.
+
+alie will let you edit an alias manualy and is only used with a existing alias.
+
+All operands and even commands are easy to change in the source.
 
 Instalation is easy just put .ali in your home folders root and source it in .bashrc with a.. include ~/.ali
-ali will use an existing .bash_aliases if it exists els make one. Thats it. 
+ali will use an existing .bash_aliases if it exists ells make and populate one. Thats it.  Have fun and love linux.
